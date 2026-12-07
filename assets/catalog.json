@@ -1,0 +1,151 @@
+{
+  "items": [
+    {
+      "id": "product-1",
+      "name": "Осетинский пирог с сыром",
+      "weight": 1000,
+      "price": 950,
+      "photo": null
+    },
+    {
+      "id": "product-2",
+      "name": "Осетинский пирог с картофелем и сыром",
+      "weight": 1000,
+      "price": 900,
+      "photo": null
+    },
+    {
+      "id": "product-3",
+      "name": "Осетинский пирог с мясом",
+      "weight": 1000,
+      "price": 1100,
+      "photo": null
+    },
+    {
+      "id": "product-4",
+      "name": "Синнабон",
+      "weight": 120,
+      "price": 150,
+      "photo": null
+    },
+    {
+      "id": "product-5",
+      "name": "Трубочка с белковым кремом",
+      "weight": 70,
+      "price": 120,
+      "photo": null
+    },
+    {
+      "id": "product-6",
+      "name": "Сочень с творогом",
+      "weight": 100,
+      "price": 130,
+      "photo": null
+    },
+    {
+      "id": "product-7",
+      "name": "Печёный пирожок с яйцом",
+      "weight": 80,
+      "price": 90,
+      "photo": null
+    },
+    {
+      "id": "product-8",
+      "name": "Печёный пирожок с картошкой",
+      "weight": 80,
+      "price": 85,
+      "photo": null
+    },
+    {
+      "id": "product-9",
+      "name": "Печёный пирожок с капустой",
+      "weight": 80,
+      "price": 85,
+      "photo": null
+    },
+    {
+      "id": "product-10",
+      "name": "Булочка с повидлом",
+      "weight": 90,
+      "price": 100,
+      "photo": null
+    },
+    {
+      "id": "product-11",
+      "name": "Кекс творожный",
+      "weight": 80,
+      "price": 110,
+      "photo": null
+    },
+    {
+      "id": "product-12",
+      "name": "Пирог-рыбник с горбушей и рисом",
+      "weight": 800,
+      "price": 750,
+      "photo": null
+    },
+    {
+      "id": "product-13",
+      "name": "Сэндвич с ветчиной и сыром",
+      "weight": 200,
+      "price": 280,
+      "photo": null
+    },
+    {
+      "id": "product-14",
+      "name": "Сэндвич с курицей и овощами",
+      "weight": 200,
+      "price": 290,
+      "photo": null
+    },
+    {
+      "id": "product-15",
+      "name": "Сэндвич вегетарианский (овощи, хумус)",
+      "weight": 200,
+      "price": 260,
+      "photo": null
+    },
+    {
+      "id": "product-16",
+      "name": "Творожно-фруктовый пирог",
+      "weight": 600,
+      "price": 500,
+      "photo": null
+    },
+    {
+      "id": "product-17",
+      "name": "Пирог с клубничным повидлом",
+      "weight": 600,
+      "price": 450,
+      "photo": null
+    },
+    {
+      "id": "product-18",
+      "name": "Хот-дог",
+      "weight": 180,
+      "price": 220,
+      "photo": null
+    }
+  ],
+  "regular": {
+    "product-1": 0,
+    "product-2": 0,
+    "product-3": 0,
+    "product-4": 0,
+    "product-5": 0,
+    "product-6": 0,
+    "product-7": 1,
+    "product-8": 1,
+    "product-9": 1,
+    "product-10": 1,
+    "product-11": 1,
+    "product-12": 2,
+    "product-13": 2,
+    "product-14": 2,
+    "product-15": 2,
+    "product-16": 2,
+    "product-17": 3,
+    "product-18": 3
+  },
+  "dates": {}
+}

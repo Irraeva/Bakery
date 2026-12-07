@@ -1,0 +1,4 @@
+/dist/
+/.local/
+/.sites-runtime/
+/.openai/hosting.json
